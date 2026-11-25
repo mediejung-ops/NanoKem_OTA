@@ -1,6 +1,8 @@
 {
     "models" : [
         { "name" : "model1", "info_url" : "https://raw.githubusercontent.com/JUN-SEOPARK/NanoKem_OTA/refs/heads/main/mcu_fw_info.json" },
-        { "name" : "model2", "info_url" : "https://raw.githubusercontent.com/JUN-SEOPARK/NanoKem_OTA/refs/heads/main/model2/mcu_fw_info.json" }
+        { "name" : "model2", "info_url" : "https://raw.githubusercontent.com/JUN-SEOPARK/NanoKem_OTA/refs/heads/main/model2/mcu_fw_info.json" },
+        { "name" : "model3", "info_url" : "https://raw.githubusercontent.com/JUN-SEOPARK/NanoKem_OTA/refs/heads/main/model3/mcu_fw_info.json" },
+        { "name" : "model4", "info_url" : "https://raw.githubusercontent.com/JUN-SEOPARK/NanoKem_OTA/refs/heads/main/model4/mcu_fw_info.json" }
     ]
 }
