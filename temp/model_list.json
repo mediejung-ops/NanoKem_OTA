@@ -1,0 +1,14 @@
+{
+  "models": [
+    {
+      "model_id": "model_1",
+      "model_name": "model_1",
+      "info_url": "https://raw.githubusercontent.com/mediejung-ops/NanoKem_OTA/refs/heads/main/models/model_1/mcu_fw_info.json"
+    },
+    {
+      "model_id": "model_2",
+      "model_name": "Model_2",
+      "info_url": "https://raw.githubusercontent.com/mediejung-ops/NanoKem_OTA/refs/heads/main/models/model_2/mcu_fw_info.json"
+    }
+  ]
+}
