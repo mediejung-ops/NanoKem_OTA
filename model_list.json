@@ -2,7 +2,7 @@
   "models": [
     {
       "model_id": "model_1",
-      "model_name": "NGTB-910CP",
+      "model_name": "model_1",
       "info_url": "https://raw.githubusercontent.com/mediejung-ops/NanoKem_OTA/refs/heads/main/models/model_1/mcu_fw_info.json"
     },
     {
