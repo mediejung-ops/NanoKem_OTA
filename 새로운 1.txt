@@ -1,2 +1,0 @@
-git remote set-url origin "https://github.com/mediejung-ops/NanoKem_OTA.git"
-git remote set-url upstream "https://github.com/mediejung-ops/NanoKem_OTA.git"
