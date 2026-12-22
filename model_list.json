@@ -9,6 +9,16 @@
       "model_id": "model_2",
       "model_name": "model_2",
       "info_url": "https://raw.githubusercontent.com/mediejung-ops/NanoKem_OTA/refs/heads/main/models/model_2/mcu_fw_info.json"
+    },
+    {
+      "model_id": "model_3",
+      "model_name": "model_3",
+      "info_url": "https://raw.githubusercontent.com/mediejung-ops/NanoKem_OTA/refs/heads/main/models/model_3/mcu_fw_info.json"
+    },
+    {
+      "model_id": "model_4",
+      "model_name": "model_4",
+      "info_url": "https://raw.githubusercontent.com/mediejung-ops/NanoKem_OTA/refs/heads/main/models/model_4/mcu_fw_info.json"
     }
   ]
 }
