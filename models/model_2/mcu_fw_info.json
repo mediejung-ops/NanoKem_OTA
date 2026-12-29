@@ -1,5 +1,5 @@
 {
-  "mcu_fw_ver": 7,
+  "mcu_fw_ver": 8,
   "mcu_fw_url": "https://raw.githubusercontent.com/mediejung-ops/NanoKem_OTA/refs/heads/main/models/model_2/ngtb-910cp(r5f100lg)_v0101_260403r00_Gen3_1Hz.mot",
   "mcu_fw_size": 393776,
   "checksum_type": "sha256",
